@@ -80,7 +80,7 @@ kotlin {
             implementation(libs.multiplatform.settings)
             implementation(libs.multiplatform.settings.coroutines)
             // Time
-            implementation("org.jetbrains.kotlinx:kotlinx-datetime:0.8.0-0.6.x-compat")
+            implementation("org.jetbrains.kotlinx:kotlinx-datetime:0.9.0-0.6.x-compat")
             implementation(libs.kotlinx.serialization.json)
 
         }
